@@ -1,0 +1,172 @@
+{
+    "0": {
+        "score": 0.5385725498199463,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.1s]_coin_sfx.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Select\\[A-1]_General_Click_coin_sfx.mp3"
+    },
+    "1": {
+        "score": 0.23965615034103394,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.6s]_synth_misc_05.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Select\\[A-2]_Special_Click_synth_misc_05.mp3"
+    },
+    "2": {
+        "score": 0.09877282381057739,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_HUD_[1s]_you_lose.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Select\\[A-3]_Control_you_lose.mp3"
+    },
+    "3": {
+        "score": 0.19992832839488983,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[1.0s]_jingles_PIZZI02.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Feedback\\[B-1]_Positive_jingles_PIZZI02.mp3"
+    },
+    "4": {
+        "score": 0.8883131146430969,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.6s]_jingles_SAX10.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Feedback\\[B-2]_Negative_jingles_SAX10.mp3"
+    },
+    "5": {
+        "score": 0.15625637769699097,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_HUD_[1s]_mission_completed.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Feedback\\[B-3]_System_mission_completed.mp3"
+    },
+    "6": {
+        "score": 0.8133544325828552,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.5s]_switch_003.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Data\\[C-1]_Text_Log_switch_003.mp3"
+    },
+    "7": {
+        "score": 0.33631089329719543,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_HUD_[0.7s]_7.mp3",
+        "saved_path": "_Final_Result\\SFX\\I_UI_Data\\[C-2]_Gauge_7.mp3"
+    },
+    "8": {
+        "score": 0.5575596690177917,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[0.8s]_stones_02.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Move\\[A-1]_Footstep_stones_02.mp3"
+    },
+    "9": {
+        "score": 0.31335341930389404,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Status_[1s]_synth_misc_01.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Move\\[A-2]_Special_Move_synth_misc_01.mp3"
+    },
+    "10": {
+        "score": 0.8748263120651245,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Gear_[0.6s]_metal_02.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Move\\[A-3]_Gear_metal_02.mp3"
+    },
+    "11": {
+        "score": 0.7487320899963379,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Status_[0.6s]_spell_01.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Status\\[B-1]_Hit_spell_01.mp3"
+    },
+    "12": {
+        "score": 0.077961266040802,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[0.7s]_6.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Status\\[B-2]_Life_6.mp3"
+    },
+    "13": {
+        "score": 0.3750227689743042,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Emote_[1s]_creature_roar_02.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Status\\[B-3]_Die_creature_roar_02.mp3"
+    },
+    "14": {
+        "score": 0.7990049719810486,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Status_[0.9s]_war_reloading.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Emotion\\[C-1]_Shout_war_reloading.mp3"
+    },
+    "15": {
+        "score": 0.375041663646698,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Emote_[2s]_sfx_06b.mp3",
+        "saved_path": "_Final_Result\\SFX\\II_Char_Emotion\\[C-2]_Comm_sfx_06b.mp3"
+    },
+    "16": {
+        "score": 0.07827392220497131,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[0.6s]_knifeSlice.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Atk\\[A-1]_Melee_knifeSlice.mp3"
+    },
+    "17": {
+        "score": 0.5243690013885498,
+        "current_file": "_AI_Sorted\\Battle\\[Battle]_Wpn_Fire_[1s]_synth_laser_07.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Atk\\[A-2]_Ranged_synth_laser_07.mp3"
+    },
+    "18": {
+        "score": 0.0918726697564125,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[2s]_sfx_18b.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Atk\\[A-3]_Magic_sfx_18b.mp3"
+    },
+    "19": {
+        "score": 0.11057381331920624,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.6s]_impactPlate_medium_000.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Hit\\[B-1]_Phys_Hit_impactPlate_medium_000.mp3"
+    },
+    "20": {
+        "score": 0.3923274874687195,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Status_[0.9s]_retro_explosion_04.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Hit\\[B-2]_Ranged_Hit_retro_explosion_04.mp3"
+    },
+    "21": {
+        "score": 0.3219837248325348,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Special_[1s]_spell_fire_02.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Hit\\[B-3]_Status_Hit_spell_fire_02.mp3"
+    },
+    "22": {
+        "score": 0.9795578122138977,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Move_[2s]_cannon_02.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Result\\[C-1]_Explosion_cannon_02.mp3"
+    },
+    "23": {
+        "score": 0.45795899629592896,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[1s]_book_03.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Result\\[C-2]_Destruct_book_03.mp3"
+    },
+    "24": {
+        "score": 0.1207665279507637,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[1s]_bang_03.mp3",
+        "saved_path": "_Final_Result\\SFX\\III_Battle_Result\\[C-3]_Env_Change_bang_03.mp3"
+    },
+    "25": {
+        "score": 0.022404296323657036,
+        "current_file": "_AI_Sorted\\Char\\[Char]_Char_Move_[2s]_jingles_STEEL07.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Nature\\[A-1]_Weather_jingles_STEEL07.mp3"
+    },
+    "26": {
+        "score": 0.044525519013404846,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[0.5s]_impactGlass_medium_000.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Nature\\[A-2]_Water_impactGlass_medium_000.mp3"
+    },
+    "27": {
+        "score": 0.005629011429846287,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[1s]_fw_05.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Nature\\[A-3]_Eco_fw_05.mp3"
+    },
+    "28": {
+        "score": 0.1022033542394638,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[0.9s]_doorOpen_1.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Mech\\[B-1]_Structure_doorOpen_1.mp3"
+    },
+    "29": {
+        "score": 0.08410877734422684,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[7s]_퍼즐-힐링_bgm_loop.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Mech\\[B-2]_Machine_퍼즐-힐링_bgm_loop.mp3"
+    },
+    "30": {
+        "score": 0.45713597536087036,
+        "current_file": "_AI_Sorted\\UI\\[UI]_UI_Select_[5s]_판타지 마법_bgm_loop.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Mech\\[B-3]_Device_판타지 마법_bgm_loop.mp3"
+    },
+    "31": {
+        "score": 0.3279978632926941,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Special_[2s]_spell_fire_03.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Object\\[C-1]_Move_Obj_spell_fire_03.mp3"
+    },
+    "32": {
+        "score": 0.9823483824729919,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[1s]_metalPot1.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Object\\[C-2]_Break_Obj_metalPot1.mp3"
+    },
+    "33": {
+        "score": 0.22723272442817688,
+        "current_file": "_AI_Sorted\\Env\\[Env]_Env_Object_[0.7s]_doorClose_1.mp3",
+        "saved_path": "_Final_Result\\SFX\\IV_Env_Object\\[C-3]_Gimmick_doorClose_1.mp3"
+    }
+}
